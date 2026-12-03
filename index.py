@@ -11,4 +11,6 @@ print("is");
 print("awesome");
 print("python","is","awesome",sep="-"); 
 
+print("my laptop is ready");
+
 
